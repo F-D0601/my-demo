@@ -1,0 +1,33 @@
+﻿# 依赖
+node_modules/
+.bower_components/
+.yarn/
+.pnp/
+.pnp.js
+
+# 环境变量 / 密钥
+.env
+.env.*
+
+# 构建产物
+dist/
+build/
+out/
+coverage/
+.next/
+.cache/
+
+# 日志
+*.log
+logs/
+npm-debug.log*
+
+# 临时 / 编辑器 / OS
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+
+# 测试产物
+*.test.js
